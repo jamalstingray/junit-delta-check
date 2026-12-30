@@ -1,0 +1,5 @@
+<testsuite name="scanner">
+  <testcase classname="Paths" name="unicode" />
+  <testcase classname="Paths" name="directory"><error type="FileNotFoundError" /></testcase>
+  <testcase classname="Paths" name="drive-letter"><failure message="separator" /></testcase>
+</testsuite>

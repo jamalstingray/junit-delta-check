@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "junit-delta-check"
+version = "0.1.0"
+description = "Compare JUnit XML reports and distinguish regressions from existing failures."
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+
+[project.scripts]
+junit-delta-check = "junit_delta_check:main"
+
+[project.urls]
+Repository = "https://github.com/jamalstingray/junit-delta-check"
+Issues = "https://github.com/jamalstingray/junit-delta-check/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.11"]
+
+[tool.setuptools]
+py-modules = ["junit_delta_check"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

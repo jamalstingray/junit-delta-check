@@ -1,0 +1,8 @@
+<testsuites>
+  <testsuite name="scanner">
+    <testcase classname="Paths" name="drive-letter"><failure message="separator" /></testcase>
+    <testcase classname="Paths" name="directory" />
+    <testcase classname="Paths" name="symlink"><error type="PermissionError" /></testcase>
+    <testcase classname="Paths" name="unicode"><failure message="encoding" /></testcase>
+  </testsuite>
+</testsuites>
